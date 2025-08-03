@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png" />
+
+    <!-- Font Awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+
+    <!-- CSS Link  -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- Javascript Link  -->
+    <script src="./js/script.js" defer></script>
+
+    <title>Frontend Mentor | IP Address Tracker</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-bg">
+        <img src="./images/pattern-bg-desktop.png" alt="img" />
+        <div class="header">
+          <div class="title">
+            <h2>IP Address Tracker</h2>
+          </div>
+          <div class="input">
+            <input
+              type="text"
+              id="input"
+              placeholder="Search for any IP address or domain" />
+            <button id="btn">
+              <i
+                class="fa-solid fa-arrow-right"
+                style="color: #fcfcfc; font-size: 18px"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="result">
+          <p>IP Address</p>
+          <h3 id="ipAddress"></h3>
+        </div>
+        <span></span>
+        <div class="result">
+          <p>Location</p>
+          <h3 id="location"></h3>
+        </div>
+        <span></span>
+        <div class="result">
+          <p>Timezone</p>
+          <h3 id="timezone"></h3>
+        </div>
+        <span></span>
+        <div class="result">
+          <p>ISP</p>
+          <h3 id="isp"></h3>
+        </div>
+      </div>
+
+      <div class="iframe">
+        <iframe src="" frameborder="0" id="iFrame" width="100%" height="100%"></iframe>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!--    
+     UTC
+    add offset value dynamically using the API
+     -->
